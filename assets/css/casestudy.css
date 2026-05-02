@@ -1,0 +1,20 @@
+.download-box {
+  /* border: 5px solid #e31e30; */
+  background: rgba(197, 197, 197, .2);
+}
+
+.download-box h3 {
+  color: #035ba9;
+  font-size: 1.5em;
+}
+
+.download-box p {
+  line-height: 1.5;
+}
+
+blockquote {
+  font-family: 'Montserrat';
+  border-left: 3px solid #035ba9;
+  font-size: 1.5em;
+  background: #f1f1f1;
+}
